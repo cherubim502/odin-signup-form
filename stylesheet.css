@@ -1,0 +1,65 @@
+html, body {
+    background-color: lightgrey;
+    height: 100%;
+    margin: 0;
+}
+
+.superbox {
+    display: flex;
+    height: 100%;
+}
+
+.image {
+    flex: 1;
+    background-image: url("jonathan-kim-46gkGRZhiXk-unsplash.jpg");
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.theform {
+    flex: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: 10px;
+}
+
+.theform div {
+    align-self: stretch;
+}
+
+.theimage {
+    width: 300px;
+}
+
+.intro {
+    font-size: xx-large;
+    margin: 5px; 
+}
+
+.theactualform {
+    background-color: white;
+    padding: 10px;
+}
+
+.theactualform div {
+    padding: 5px;
+}
+
+.loginlink {
+    padding: 10px;
+}
+
+.formheader {
+    font-size: x-large;
+}
+
+.signupbox {
+    display: flex;
+}
+
+.formrow {
+    display: flex;
+    flex-direction: column;
+}

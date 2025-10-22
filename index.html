@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>Odin Project - Sign-up Form</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <!-- Plot-out area -->
+    <div class="superbox">
+    <!-- - Left half is the image. Is there a way I can crop it without modifying the original image? And what size does it need to be? -->
+    <!-- Is there also a way I can impress text over an image? -->
+    <!-- Or am I stuck and have to edit it manually? -->
+        <div class="image">
+            <!-- Add a logo here, with text- make myself? -->
+        </div>
+    <!-- - Right half is the actual sign-up form. Vertically-centered vertical flexbox. -->
+        <div class="theform">
+            <div class="intro">
+                This is not a real online service!
+                Sign up today to gain access to all sorts of stuff!
+            </div>
+            <div class="theactualform">
+                <form>
+                    <div class="formheader">
+                        Let's do this!
+                    </div>
+                    <div class="signupbox">
+                        <div id="col1">
+                            <div id="row1" class="formrow">
+                                <label for="firstname">First Name</label>
+                                <input type="text" name="firstname" id="firstname" required/>
+                            </div>
+                            <div id="row2" class="formrow">
+                                <label for="email">Email Address</label>
+                                <input type="email" name="email" id="email" required/>
+                            </div>
+                            <div id="row3" class="formrow">
+                                <label for="password">Password</label>
+                                <input type="password" name="password" id="password" required/>
+                            </div>
+                        </div>
+                        <div id="col2">
+                            <div id="row1" class="formrow">
+                                <label for="lastname">Last Name</label>
+                                <input type="text" name="lastname" id="lastname" required/>
+                            </div>
+                            <div id="row2" class="formrow">
+                                <label for="phone">Phone Number</label>
+                                <input type="text" name="phone" id="phone"/>
+                            </div>
+                            <div id="row3" class="formrow">
+                                <label for="passwordconf">Confirm Password</label>
+                                <input type="password" name="passwordconf" id="passwordconf" required/>
+                            </div>
+                        </div>
+                    </div>
+                    <div> <button>Create Account</button> </div>
+                </form>
+            </div>
+            <div class="loginlink">Already have an account? Log in here!</div>
+        </div>
+    <!--    - Intro text
+    <!--    - Actual sign-up.
+    <!--       - The submit button- should that be part of the same div? Technically speaking yes- should not be a fluff version. -->
+    </div>
+</body>
+</html>
